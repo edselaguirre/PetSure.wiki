@@ -1,0 +1,3 @@
+- Please multiple run the project. PetSure.API and PetSure.Web.
+- Set PetSure.API default port to 8888.
+- All uploaded files will be saved on ~/Upload/{PetName}
